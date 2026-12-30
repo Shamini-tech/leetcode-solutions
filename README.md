@@ -2,13 +2,15 @@
 
 My LeetCode solutions in Python. Each file notes the approach and complexity.
 
-**Solved: 12**
+**Solved: 16**
 
 | # | Problem | Technique |
 |---|---|---|
 | 1 | Two Sum | Hash map |
 | 20 | Valid Parentheses | Stack |
 | 21 | Merge Two Sorted Lists | Linked list, dummy node |
+| 70 | Climbing Stairs | Dynamic programming |
+| 83 | Remove Duplicates from Sorted List | Linked list traversal |
 | 121 | Best Time to Buy and Sell Stock | Running minimum |
 | 125 | Valid Palindrome | Two pointers |
 | 141 | Linked List Cycle | Fast and slow pointers |
@@ -18,3 +20,5 @@ My LeetCode solutions in Python. Each file notes the approach and complexity.
 | 242 | Valid Anagram | Character counting |
 | 283 | Move Zeroes | Two pointers |
 | 704 | Binary Search | Binary search |
+| 746 | Min Cost Climbing Stairs | Dynamic programming |
+| 876 | Middle of the Linked List | Fast and slow pointers |
