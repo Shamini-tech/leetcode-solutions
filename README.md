@@ -2,16 +2,20 @@
 
 My LeetCode solutions in Python. Each file notes the approach and complexity.
 
-**Solved: 25**
+**Solved: 30**
 
 | # | Problem | Technique |
 |---|---|---|
 | 1 | Two Sum | Hash map |
+| 3 | Longest Substring Without Repeating Characters | Sliding window |
 | 9 | Palindrome Number | Reverse half the digits |
+| 11 | Container With Most Water | Two pointers |
 | 13 | Roman to Integer | Hash map |
 | 14 | Longest Common Prefix | Character-by-character comparison |
 | 20 | Valid Parentheses | Stack |
 | 21 | Merge Two Sorted Lists | Linked list, dummy node |
+| 49 | Group Anagrams | Hash map, letter counts |
+| 53 | Maximum Subarray | Kadane's algorithm |
 | 58 | Length of Last Word | Backward string traversal |
 | 66 | Plus One | Array, carry handling |
 | 70 | Climbing Stairs | Dynamic programming |
@@ -23,6 +27,7 @@ My LeetCode solutions in Python. Each file notes the approach and complexity.
 | 169 | Majority Element | Boyer-Moore voting |
 | 206 | Reverse Linked List | Pointer reversal |
 | 217 | Contains Duplicate | Set |
+| 238 | Product of Array Except Self | Prefix and suffix products |
 | 242 | Valid Anagram | Character counting |
 | 268 | Missing Number | Sum formula |
 | 283 | Move Zeroes | Two pointers |
