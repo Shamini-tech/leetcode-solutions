@@ -2,7 +2,7 @@
 
 My LeetCode solutions in Python. Each file notes the approach and complexity.
 
-**Solved: 35**
+**Solved: 40**
 
 | # | Problem | Technique |
 |---|---|---|
@@ -15,6 +15,8 @@ My LeetCode solutions in Python. Each file notes the approach and complexity.
 | 15 | 3Sum | Sorting and two pointers |
 | 20 | Valid Parentheses | Stack |
 | 21 | Merge Two Sorted Lists | Linked list, dummy node |
+| 33 | Search in Rotated Sorted Array | Binary search |
+| 36 | Valid Sudoku | Bitmasks |
 | 49 | Group Anagrams | Hash map, letter counts |
 | 53 | Maximum Subarray | Kadane's algorithm |
 | 58 | Length of Last Word | Backward string traversal |
@@ -26,6 +28,7 @@ My LeetCode solutions in Python. Each file notes the approach and complexity.
 | 128 | Longest Consecutive Sequence | Set |
 | 136 | Single Number | XOR (bit manipulation) |
 | 141 | Linked List Cycle | Fast and slow pointers |
+| 155 | Min Stack | Stack with running minimum |
 | 167 | Two Sum II | Two pointers |
 | 169 | Majority Element | Boyer-Moore voting |
 | 206 | Reverse Linked List | Pointer reversal |
@@ -36,8 +39,10 @@ My LeetCode solutions in Python. Each file notes the approach and complexity.
 | 283 | Move Zeroes | Two pointers |
 | 347 | Top K Frequent Elements | Bucket sort |
 | 349 | Intersection of Two Arrays | Set |
+| 567 | Permutation in String | Sliding window |
 | 704 | Binary Search | Binary search |
 | 739 | Daily Temperatures | Monotonic stack |
 | 746 | Min Cost Climbing Stairs | Dynamic programming |
+| 875 | Koko Eating Bananas | Binary search on the answer |
 | 876 | Middle of the Linked List | Fast and slow pointers |
 | 977 | Squares of a Sorted Array | Two pointers |
